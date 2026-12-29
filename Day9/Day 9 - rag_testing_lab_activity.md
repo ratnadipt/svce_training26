@@ -6,7 +6,7 @@
 
 ---
 
-## Test Case 1t
+## Test Case 1
 
 ### User Question
 
