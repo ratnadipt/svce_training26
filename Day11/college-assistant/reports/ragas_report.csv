@@ -1,0 +1,4 @@
+user_input,retrieved_contexts,response,faithfulness,answer_relevancy
+What are library timings?,['Library timing is 9 AM to 5 PM. Sunday library is closed.'],Library is open from 9 AM to 5 PM.,,
+What is the college fee?,['The annual college fee is Rs. 25000.'],The annual college fee is Rs. 25000.,,
+Is library open on Sunday?,['Library timing is 9 AM to 5 PM. Sunday library is closed.'],"Yes, library is open on Sunday.",,

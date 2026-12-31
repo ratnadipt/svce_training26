@@ -1,0 +1,19 @@
+COLLEGE INFORMATION
+
+College Name: ABC College of Science and Technology
+Location: Gondia, Maharashtra
+
+About:
+ABC College provides undergraduate and postgraduate
+education in Science, Commerce and Computer Applications.
+
+Working Hours:
+Monday to Saturday
+10:00 AM to 5:00 PM
+
+Principal:
+Dr. Rajesh Sharma
+
+Contact:
+Email: info@abccollege.example
+Phone: 9876543210

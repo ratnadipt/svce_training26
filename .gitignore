@@ -8,7 +8,7 @@ venv/
 # Python cache files
 __pycache__/
 *.py[cod]
-
+vectorstore/
 # Distribution / build files
 dist/
 build/
